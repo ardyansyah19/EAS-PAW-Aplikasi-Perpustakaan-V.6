@@ -1,0 +1,35 @@
+{
+  "name": "perpustakaan-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frontend Perpustakaan Universitas (SvelteKit 2 + Svelte 5, SPA, Capacitor)",
+  "scripts": {
+    "postinstall": "node scripts/pastikan-env.mjs",
+    "predev": "node scripts/pastikan-env.mjs",
+    "dev": "vite dev",
+    "prebuild": "node scripts/pastikan-env.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "precheck": "node scripts/pastikan-env.mjs",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "precap:sync": "node scripts/pastikan-env.mjs",
+    "cap:sync": "vite build && cap sync android",
+    "cap:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/camera": "8.2.8",
+    "@capacitor/core": "8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1",
+    "@sveltejs/adapter-static": "3.0.11",
+    "@sveltejs/kit": "2.70.4",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.60.2",
+    "svelte-check": "4.8.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  }
+}
